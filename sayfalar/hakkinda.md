@@ -21,3 +21,10 @@ What will you find here? Besides my academic research, I am interested in readin
 Besides longer posts, there will also be notes. Some of them may later become longer posts. I will share parts of my personal notes here.
 
 I hope this blog becomes a good digital archive over time, first of all for myself.
+
+## Find me
+
+- **Email:** [baydrogo@tuta.com](mailto:baydrogo@tuta.com)
+- **Micro.blog:** [@baydrogo](https://micro.blog/baydrogo)
+- **Mastodon and the fediverse:** follow `@baydrogo@micro.blog` from your account
+- **More ways to follow:** [Follow](/follow/) (RSS, newsletter)
