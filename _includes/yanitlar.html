@@ -1,0 +1,27 @@
+{%- comment -%}
+  Micro.blog yanıtları (yalnızca İngilizce yazılar micro.blog'a gider).
+  Yanıtlar derlemede _plugins/yanitlar.rb ile çekilir; okurun tarayıcısı dışarı bağlanmaz.
+{%- endcomment -%}
+{%- if page.lang == "en" and site.micro_blog %}
+{%- assign ys = page.yanitlar %}
+<section class="yanitlar" id="replies">
+  <h2>Replies</h2>
+  {%- if ys and ys.size > 0 %}
+  <ol class="yanit-listesi">
+    {%- for y in ys %}
+    <li class="yanit">
+      <p class="yanit-ust">
+        {%- if y.profil %}<a href="{{ y.profil }}" rel="nofollow ugc noopener" target="_blank">{{ y.ad | escape }}</a>{% else %}{{ y.ad | escape }}{% endif %}
+        {%- if y.tarih %} · {% if y.adres %}<a href="{{ y.adres }}" rel="nofollow ugc noopener" target="_blank">{% endif %}<time datetime="{{ y.tarih }}">{{ y.tarih | date: "%-d %b %Y" }}</time>{% if y.adres %}</a>{% endif %}{% endif %}
+      </p>
+      <div class="yanit-metin">{{ y.metin }}</div>
+    </li>
+    {%- endfor %}
+  </ol>
+  {%- endif %}
+  <p class="yanit-cagri">
+    <a href="{{ page.yanit_adresi | default: site.micro_blog }}" target="_blank" rel="noopener">Reply on Micro.blog</a>
+    <span>or from Mastodon by mentioning <b>@baydrogo@micro.blog</b></span>
+  </p>
+</section>
+{%- endif %}

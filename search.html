@@ -1,0 +1,20 @@
+---
+layout: default
+title: Search
+permalink: /search/
+---
+<h1 class="sayfa-basligi">Search</h1>
+<p class="sayfa-aciklama">Search all posts and notes.</p>
+<link rel="stylesheet" href="{{ '/pagefind/pagefind-ui.css' | relative_url }}">
+<div id="arama"></div>
+<noscript><p>Search needs JavaScript. You can also browse the <a href="{{ '/arsiv/' | relative_url }}">archive</a> or <a href="{{ '/etiketler/' | relative_url }}">tags</a>.</p></noscript>
+<script src="{{ '/pagefind/pagefind-ui.js' | relative_url }}"></script>
+<script>
+  window.addEventListener("DOMContentLoaded", function () {
+    new PagefindUI({
+      element: "#arama", showImages: false, showSubResults: false, resetStyles: false,
+      translations: { placeholder: "Search posts and notes", zero_results: "Nothing found for [SEARCH_TERM]" }
+    });
+    var kutu = document.querySelector("#arama input"); if (kutu) kutu.focus();
+  });
+</script>

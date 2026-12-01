@@ -808,3 +808,42 @@ html[data-tema], html:not([data-tema]) { --mavi: var(--metin); }
 .sade-liste .liste-sag { display: flex; align-items: baseline; gap: 0.6rem; flex-shrink: 0; }
 .sade-liste .tur-isareti { font-size: 12px; color: var(--soluk); letter-spacing: 0.02em; }
 .son-yazilar + .tumu-bag { display: flex; gap: 1.5rem; }
+
+/* Micro.blog yanıtları */
+.yanitlar { margin: 3rem 0 0; padding-top: 1.25rem; border-top: var(--kesik); }
+.yanitlar h2 { margin: 0 0 0.8rem; font-size: 14px; font-weight: 600; letter-spacing: 0; color: var(--soluk); }
+.yanit-listesi { list-style: none; margin: 0 0 1.25rem; padding: 0; }
+.yanit { padding: 0.9rem 0; border-top: var(--kesik); }
+.yanit:first-child { border-top: 0; padding-top: 0.2rem; }
+.yanit-ust { margin: 0 0 0.25rem; font-size: 14px; color: var(--soluk); }
+.yanit-ust a { color: var(--metin); font-weight: 500; text-decoration: none; }
+.yanit-ust a:hover { text-decoration: underline; }
+.yanit-metin { font-size: 16px; line-height: 1.55; }
+.yanit-metin p { margin: 0 0 0.5rem; }
+.yanit-metin a { text-decoration: underline; text-decoration-color: var(--soluk); text-underline-offset: 0.2em; }
+.yanit-cagri { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 0.8rem; margin: 0; font-size: 15px; }
+.yanit-cagri a { padding: 6px 15px 7px; border-radius: 999px; background: var(--ikincil); color: var(--metin); text-decoration: none; font-size: 14px; }
+.yanit-cagri a:hover { background: var(--metin); color: var(--zemin); text-decoration: none; }
+.yanit-cagri span { color: var(--soluk); font-size: 14px; }
+.yanit-cagri b { font-weight: 500; color: var(--metin); }
+
+/* Arama düğmesi ve Pagefind arayüzü */
+.arama-dugme {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 1.9rem; height: 1.9rem; margin: -0.3rem 0 -0.3rem 0.4rem; border-radius: 50%; color: var(--soluk);
+}
+.arama-dugme:hover { color: var(--metin); background: var(--ikincil); text-decoration: none; }
+.tema-dugme { margin-left: 0.1rem; }
+#arama {
+  --pagefind-ui-font: var(--govde); --pagefind-ui-scale: 0.9;
+  --pagefind-ui-primary: var(--metin); --pagefind-ui-text: var(--metin);
+  --pagefind-ui-background: var(--zemin); --pagefind-ui-border: var(--cizgi);
+  --pagefind-ui-tag: var(--ikincil); --pagefind-ui-border-width: 1px; --pagefind-ui-border-radius: 8px;
+  margin-top: 1.5rem;
+}
+#arama mark { background: var(--ikincil); color: var(--metin); }
+.takip h2 { font-size: 20px; line-height: 28px; margin: 2rem 0 0.4rem; }
+.takip ul { padding-left: 1.1rem; }
+@media (max-width: 600px) { .arama-dugme { margin-left: 0; } }
+#arama .pagefind-ui__search-input:focus, #arama .pagefind-ui__search-input:focus-visible { outline: 2px solid var(--metin); outline-offset: 0; }
+#arama .pagefind-ui__search-clear { background: transparent; color: var(--soluk); }

@@ -55,6 +55,9 @@ defaults:
     values:
       lang: "tr"
 
+keep_files:
+  - pagefind
+
 exclude:
   - Gemfile
   - Gemfile.lock

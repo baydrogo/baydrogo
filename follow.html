@@ -1,0 +1,25 @@
+---
+layout: default
+title: Follow
+permalink: /follow/
+---
+<h1 class="sayfa-basligi">Follow</h1>
+<p class="sayfa-aciklama">New posts and notes, wherever you read.</p>
+<div class="sayfa icerik takip">
+  <h2>On the fediverse</h2>
+  <ul>
+    <li><b>Micro.blog:</b> <a href="{{ site.micro_blog }}" rel="me">@baydrogo</a></li>
+    <li><b>Mastodon and the fediverse:</b> follow <code>@baydrogo@micro.blog</code> from your account.</li>
+  </ul>
+  <h2>By feed</h2>
+  <ul>
+    <li><b>English posts only:</b> <a href="{{ '/en/feed.xml' | relative_url }}">RSS</a> · <a href="{{ '/en/feed.json' | relative_url }}">JSON Feed</a></li>
+    <li><b>Everything, including older Turkish posts:</b> <a href="{{ '/feed.xml' | relative_url }}">RSS</a> · <a href="{{ '/feed.json' | relative_url }}">JSON Feed</a></li>
+  </ul>
+  {%- if site.bulten %}
+  <h2>By email</h2>
+  <ul>
+    <li>Get new posts in your inbox: <a href="{{ site.bulten }}">subscribe to the newsletter</a>.</li>
+  </ul>
+  {%- endif %}
+</div>
