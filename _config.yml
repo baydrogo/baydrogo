@@ -13,6 +13,12 @@ baseurl: ""
 
 # İsteğe bağlı IndieWeb bağlantıları. Doldurulanlar sayfanın <head> kısmına eklenir.
 micro_blog: "https://micro.blog/baydrogo"          # rel="me": micro.blog profili doğrulaması
+# Okuma sayfası: micro.blog kitaplıkları (her raf micro.blog'da bir sayfaya bağlı)
+okuma:
+  - baslik: "Currently reading"
+    adres: "https://baydrogo.micro.blog/reading/"
+  - baslik: "Finished reading"          # micro.blog'da bir sayfaya (/finished/) bağlanınca görünür
+    adres: "https://baydrogo.micro.blog/finished/"
 # mastodon: "https://mastodon.social/@baydrogo"   # rel="me" doğrulaması için
 # webmention: "baydrogo.com"                      # webmention.io kullanıcı adı
 

@@ -847,3 +847,27 @@ html[data-tema], html:not([data-tema]) { --mavi: var(--metin); }
 @media (max-width: 600px) { .arama-dugme { margin-left: 0; } }
 #arama .pagefind-ui__search-input:focus, #arama .pagefind-ui__search-input:focus-visible { outline: 2px solid var(--metin); outline-offset: 0; }
 #arama .pagefind-ui__search-clear { background: transparent; color: var(--soluk); }
+
+/* Okuma sayfası: kapak solda, ad ve yazar sağda, ince çizgilerle ayrılmış sade liste */
+.kitaplar { list-style: none; margin: 0; padding: 0; }
+.kitap { display: flex; gap: 20px; align-items: flex-start; padding: 18px 0; border-bottom: var(--kesik); }
+.kitap:first-child { padding-top: 0; }
+.kitap-kapak { flex: none; width: 72px; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 3px; box-shadow: 0 0 0 1px var(--cizgi); }
+.kitap-kapak.bos { display: block; background: var(--cizgi); }
+.kitap-bilgi { display: flex; flex-direction: column; gap: 4px; }
+.kitap-ad { font-size: 17px; line-height: 1.4; font-weight: 500; }
+.kitap-yazar { font-size: 15px; color: var(--soluk); }
+.okuma h2 { margin: 0 0 18px; }
+.okuma .kitaplar + h2 { margin-top: 44px; }
+
+/* Telefon: menüde altı bağlantı var; arama ve tema düğmeleri site adının satırına, sağa çıkar */
+@media (max-width: 600px) {
+  .ust-kutu { position: relative; }
+  .ust .arama-dugme, .ust .tema-dugme { position: absolute; top: 0; }
+  .ust .tema-dugme { right: -0.4rem; margin: 0; }
+  .ust .arama-dugme { right: 2.1rem; }
+  .ust .menu { margin-left: -0.45rem; gap: 0; }
+  .ust .menu a:not(.arama-dugme) { padding: 0.25rem 0.45rem; font-size: 14.5px; }
+  .ust .arama-dugme, .ust .tema-dugme { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; margin: 0; padding: 0; }
+}
+@media (max-width: 370px) { .ust .menu { flex-wrap: wrap; } }

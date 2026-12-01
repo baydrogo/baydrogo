@@ -39,6 +39,7 @@
   {%- elsif page.tur == "yazi" or u == "/posts/" -%}{%- assign bolum = "yazilar" -%}
   {%- elsif page.tur == "not" or u == "/notes/" -%}{%- assign bolum = "notlar" -%}
   {%- elsif u == "/archive/" or u == "/tags/" or u contains "/yazar/" -%}{%- assign bolum = "arsiv" -%}
+  {%- elsif u == "/reading/" -%}{%- assign bolum = "okuma" -%}
   {%- elsif u == "/about/" -%}{%- assign bolum = "hakkinda" -%}
   {%- endif %}
   <div class="sade">

@@ -1,0 +1,31 @@
+---
+layout: default
+title: Reading
+permalink: /reading/
+description: "Books I am reading now and books I have finished."
+---
+<h1 class="sayfa-basligi">Reading</h1>
+<p class="sayfa-aciklama">Books on my desk, kept on <a href="{{ site.micro_blog }}">Micro.blog</a>.</p>
+<div class="okuma">
+{%- assign dolu = 0 -%}
+{%- for raf in site.data.okuma %}
+  {%- if raf.kitaplar.size > 0 %}
+  {%- assign dolu = dolu | plus: 1 %}
+  <h2>{{ raf.baslik }}</h2>
+  <ul class="kitaplar">
+    {%- for k in raf.kitaplar %}
+    <li class="kitap">
+      {%- if k.kapak %}<img class="kitap-kapak" src="{{ k.kapak | relative_url }}" alt="" loading="lazy"{% if k.renk %} style="background:{{ k.renk }}"{% endif %}>{% else %}<span class="kitap-kapak bos"></span>{% endif %}
+      <span class="kitap-bilgi">
+        <span class="kitap-ad">{{ k.ad }}</span>
+        {%- if k.yazar != "" %}<span class="kitap-yazar">{{ k.yazar }}</span>{% endif %}
+      </span>
+    </li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+{%- endfor %}
+{%- if dolu == 0 %}
+  <p class="soluk">Nothing on the shelves right now.</p>
+{%- endif %}
+</div>
