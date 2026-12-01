@@ -1,0 +1,12 @@
+# Eski adres → yeni adres. _plugins/yonlendirmeler.rb her eski adreste
+# okuru yeni adrese götüren küçük bir sayfa üretir (Google bunu taşınma olarak anlar).
+- eski: /hakkinda/
+  yeni: /about/
+- eski: /yazilar/
+  yeni: /posts/
+- eski: /notlar/
+  yeni: /notes/
+- eski: /arsiv/
+  yeni: /archive/
+- eski: /etiketler/
+  yeni: /tags/

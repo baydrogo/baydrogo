@@ -1,7 +1,7 @@
 ---
 layout: sayfa
 title: "About"
-permalink: /hakkinda/
+permalink: /about/
 description: "The blog takes its name from Giovanni Drogo, the hero of Dino Buzzati's novel The Tartar Steppe (Bay is Turkish for Mr.): notes from a room in the Bastiani Fortress. Alongside my academic research: posts and notes on reading, writing, note-taking, personal knowledge management and digital tools, and on fountain pens and notebooks."
 lang: en
 kaynak: "Baydrogo/Hakkında.md"

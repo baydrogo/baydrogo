@@ -8,10 +8,10 @@
     </div>
     <nav class="menu">
       <a href="{{ '/' | relative_url }}"{% if include.bolum == "akis" %} aria-current="page"{% endif %}>Blog</a>
-      <a href="{{ '/yazilar/' | relative_url }}"{% if include.bolum == "yazilar" %} aria-current="page"{% endif %}>Posts</a>
-      <a href="{{ '/notlar/' | relative_url }}"{% if include.bolum == "notlar" %} aria-current="page"{% endif %}>Notes</a>
-      <a href="{{ '/arsiv/' | relative_url }}"{% if include.bolum == "arsiv" %} aria-current="page"{% endif %}>Archive</a>
-      <a href="{{ '/hakkinda/' | relative_url }}"{% if include.bolum == "hakkinda" %} aria-current="page"{% endif %}>About</a>
+      <a href="{{ '/posts/' | relative_url }}"{% if include.bolum == "yazilar" %} aria-current="page"{% endif %}>Posts</a>
+      <a href="{{ '/notes/' | relative_url }}"{% if include.bolum == "notlar" %} aria-current="page"{% endif %}>Notes</a>
+      <a href="{{ '/archive/' | relative_url }}"{% if include.bolum == "arsiv" %} aria-current="page"{% endif %}>Archive</a>
+      <a href="{{ '/about/' | relative_url }}"{% if include.bolum == "hakkinda" %} aria-current="page"{% endif %}>About</a>
       <a class="arama-dugme" href="{{ '/search/' | relative_url }}" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
       <button class="tema-dugme" type="button" aria-label="Toggle light/dark theme" title="Toggle theme">
         <svg class="ay" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>

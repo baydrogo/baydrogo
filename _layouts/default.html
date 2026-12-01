@@ -36,10 +36,10 @@
 <body>
   {%- assign u = page.url -%}
   {%- if u == "/" or u contains "/sayfa/" -%}{%- assign bolum = "akis" -%}
-  {%- elsif page.tur == "yazi" or u == "/yazilar/" -%}{%- assign bolum = "yazilar" -%}
-  {%- elsif page.tur == "not" or u == "/notlar/" -%}{%- assign bolum = "notlar" -%}
-  {%- elsif u == "/arsiv/" or u == "/etiketler/" or u contains "/yazar/" -%}{%- assign bolum = "arsiv" -%}
-  {%- elsif u == "/hakkinda/" -%}{%- assign bolum = "hakkinda" -%}
+  {%- elsif page.tur == "yazi" or u == "/posts/" -%}{%- assign bolum = "yazilar" -%}
+  {%- elsif page.tur == "not" or u == "/notes/" -%}{%- assign bolum = "notlar" -%}
+  {%- elsif u == "/archive/" or u == "/tags/" or u contains "/yazar/" -%}{%- assign bolum = "arsiv" -%}
+  {%- elsif u == "/about/" -%}{%- assign bolum = "hakkinda" -%}
   {%- endif %}
   <div class="sade">
     {% include ust.html bolum=bolum %}

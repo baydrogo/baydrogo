@@ -1,10 +1,10 @@
 ---
 layout: default
 title: Archive
-permalink: /arsiv/
+permalink: /archive/
 ---
 <h1 class="sayfa-basligi">Archive</h1>
-<p class="sayfa-aciklama">{{ site.posts | where: "tur", "yazi" | size }} posts, {{ site.posts | where: "tur", "not" | size }} notes. Browse by <a href="{{ '/etiketler/' | relative_url }}">tag</a>.</p>
+<p class="sayfa-aciklama">{{ site.posts | where: "tur", "yazi" | size }} posts, {{ site.posts | where: "tur", "not" | size }} notes. Browse by <a href="{{ '/tags/' | relative_url }}">tag</a>.</p>
 {%- assign yillar = site.posts | group_by_exp: "g", "g.date | date: '%Y'" %}
 {%- for yil in yillar %}
 <section class="grup">

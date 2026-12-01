@@ -15,10 +15,10 @@
 
   <nav class="menu">
     <a href="{{ '/' | relative_url }}"{% if include.bolum == "akis" %} aria-current="page"{% endif %}>Akış</a>
-    <a href="{{ '/yazilar/' | relative_url }}"{% if include.bolum == "yazilar" %} aria-current="page"{% endif %}>Yazılar</a>
-    <a href="{{ '/notlar/' | relative_url }}"{% if include.bolum == "notlar" %} aria-current="page"{% endif %}>Notlar</a>
-    <a href="{{ '/arsiv/' | relative_url }}"{% if include.bolum == "arsiv" %} aria-current="page"{% endif %}>Arşiv</a>
-    <a href="{{ '/hakkinda/' | relative_url }}"{% if include.bolum == "hakkinda" %} aria-current="page"{% endif %}>Hakkında</a>
+    <a href="{{ '/posts/' | relative_url }}"{% if include.bolum == "yazilar" %} aria-current="page"{% endif %}>Yazılar</a>
+    <a href="{{ '/notes/' | relative_url }}"{% if include.bolum == "notlar" %} aria-current="page"{% endif %}>Notlar</a>
+    <a href="{{ '/archive/' | relative_url }}"{% if include.bolum == "arsiv" %} aria-current="page"{% endif %}>Arşiv</a>
+    <a href="{{ '/about/' | relative_url }}"{% if include.bolum == "hakkinda" %} aria-current="page"{% endif %}>Hakkında</a>
   </nav>
 
   <div class="kenar-bolum">
@@ -35,8 +35,8 @@
   <div class="kenar-bolum">
     <p class="kenar-baslik">Etiketler</p>
     <p class="kenar-etiketler">
-      {%- for ad in sik %}<a href="{{ '/etiketler/' | relative_url }}#{{ ad | slugify }}">#{{ ad }}</a>{% endfor %}
-      {%- if site.tags.size > 12 %}<a class="tumu" href="{{ '/etiketler/' | relative_url }}">tümü →</a>{% endif %}
+      {%- for ad in sik %}<a href="{{ '/tags/' | relative_url }}#{{ ad | slugify }}">#{{ ad }}</a>{% endfor %}
+      {%- if site.tags.size > 12 %}<a class="tumu" href="{{ '/tags/' | relative_url }}">tümü →</a>{% endif %}
     </p>
   </div>
   {%- endif %}

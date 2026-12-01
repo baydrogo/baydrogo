@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Notes
-permalink: /notlar/
+permalink: /notes/
 ---
 <h1 class="sayfa-basligi">Notes</h1>
 <p class="sayfa-aciklama">Short, in-the-moment notes: thoughts waiting to become posts.</p>
@@ -17,7 +17,7 @@ permalink: /notlar/
       {%- if g.baslikli %}<h2 class="not-baslik p-name"><a href="{{ g.url | relative_url }}">{{ g.title }}</a></h2>{% endif %}
       <div class="e-content not-metni">{{ g.content }}</div>
       {%- if g.tags.size > 0 %}
-      <p class="not-etiketler">{% for tag in g.tags %}<a class="p-category" href="{{ '/etiketler/' | relative_url }}#{{ tag | slugify }}">#{{ tag }}</a>{% endfor %}</p>
+      <p class="not-etiketler">{% for tag in g.tags %}<a class="p-category" href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}">#{{ tag }}</a>{% endfor %}</p>
       {%- endif %}
     </div>
   </article>

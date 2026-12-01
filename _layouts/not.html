@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<a class="geri-don" href="{{ '/notlar/' | relative_url }}">← Notes</a>
+<a class="geri-don" href="{{ '/notes/' | relative_url }}">← Notes</a>
 <article class="tek tek-not h-entry" data-pagefind-body{% unless page.baslikli %} data-pagefind-meta="title:{{ content | kesit: 10 | escape }}"{% endunless %}>
   {%- if page.baslikli %}
   <h1 class="p-name">{{ page.title }}</h1>
@@ -11,7 +11,7 @@ layout: default
     {{ content }}
   </div>
   {%- if page.tags.size > 0 %}
-  <p class="etiket-haplari" data-pagefind-ignore>{% for tag in page.tags %}<a class="p-category" href="{{ '/etiketler/' | relative_url }}#{{ tag | slugify }}">{{ tag }}</a>{% endfor %}</p>
+  <p class="etiket-haplari" data-pagefind-ignore>{% for tag in page.tags %}<a class="p-category" href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}">{{ tag }}</a>{% endfor %}</p>
   {%- endif %}
   <div data-pagefind-ignore>
   {% include geri-baglantilar.html %}
