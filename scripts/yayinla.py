@@ -273,11 +273,15 @@ def donustur(g, yayimlananlar, dosyalar, gorseller):
 
     kaynak = f"kaynak: {yaml_metin(g.yol.relative_to(KASA))}"
     ozet = al(g.ozellik, "özet", "ozet")
+    dil = al(g.ozellik, "dil", "lang", "language")
+    dil = str(liste(dil)[0]).strip().lower() if dil else ""
 
     if g.tur == "sayfa":
         on = ["---", "layout: sayfa", f"title: {yaml_metin(g.baslik)}", f"permalink: {g.url}"]
         if ozet:
             on.append(f"description: {yaml_metin(ozet)}")
+        if dil:
+            on.append(f"lang: {dil}")
         on += [kaynak, "---"]
         return "\n".join(on) + "\n" + metin.strip() + "\n"
 
@@ -288,6 +292,8 @@ def donustur(g, yayimlananlar, dosyalar, gorseller):
         on.append(f"title: {yaml_metin(g.baslik)}")
     if ozet:
         on.append(f"description: {yaml_metin(ozet)}")
+    if dil:
+        on.append(f"lang: {dil}")
     yazar = al(g.ozellik, "yazar")
     if yazar:
         on.append(f"author: {yaml_metin(liste(yazar)[0])}")

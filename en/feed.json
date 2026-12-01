@@ -1,0 +1,31 @@
+---
+layout: null
+permalink: /en/feed.json
+---
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": {{ site.title | jsonify }},
+  "description": "English posts and notes from Baydrogo",
+  "home_page_url": {{ '/' | absolute_url | jsonify }},
+  "feed_url": {{ '/en/feed.json' | absolute_url | jsonify }},
+  "language": "en",
+  "items": [
+    {%- assign mutlak_src = 'src="' | append: site.url | append: '/' -%}
+    {%- assign mutlak_href = 'href="' | append: site.url | append: '/' -%}
+    {%- assign ingilizce = site.posts | where: "lang", "en" %}
+    {%- for g in ingilizce limit: 30 %}
+    {%- assign icerik = g.content | replace: 'src="/', mutlak_src | replace: 'href="/', mutlak_href %}
+    {
+      "id": {{ g.url | absolute_url | jsonify }},
+      "url": {{ g.url | absolute_url | jsonify }},
+      {%- if g.tur != "not" or g.baslikli %}
+      "title": {{ g.title | jsonify }},
+      {%- endif %}
+      "content_html": {{ icerik | jsonify }},
+      "date_published": {{ g.date | date_to_xmlschema | jsonify }},
+      "authors": [{ "name": {{ g.author | default: site.author | jsonify }} }],
+      "tags": {{ g.tags | jsonify }}
+    }{% unless forloop.last %},{% endunless %}
+    {%- endfor %}
+  ]
+}

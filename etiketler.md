@@ -1,5 +1,5 @@
 ---
 layout: tags
-title: Etiketler
+title: Tags
 permalink: /etiketler/
 ---

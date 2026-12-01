@@ -3,12 +3,12 @@ layout: default
 ---
 {%- assign yazar = page.author | default: site.author -%}
 {%- assign kelime = content | strip_html | number_of_words -%}
-<a class="geri-don" href="{{ '/yazilar/' | relative_url }}">← Yazılar</a>
+<a class="geri-don" href="{{ '/yazilar/' | relative_url }}">← Posts</a>
 <article class="tek h-entry">
   <h1 class="p-name">{{ page.title }}</h1>
   <p class="ust-bilgi">
     <a class="u-url" href="{{ page.url | relative_url }}"><time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}">{% include tarih.html tarih=page.date %}</time></a>
-    · {% include tur.html girdi=page %} · {{ kelime | divided_by: 200 | plus: 1 }} dk okuma
+    · {% include tur.html girdi=page %} · {{ kelime | divided_by: 200 | plus: 1 }} min read
     {%- if yazar != site.author %} · <a class="p-author h-card" href="{{ '/yazar/' | append: yazar | slugify: 'latin' | append: '/' | relative_url }}">{{ yazar }}</a>{% endif %}
   </p>
   <div class="icerik e-content">

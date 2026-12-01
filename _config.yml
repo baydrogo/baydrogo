@@ -3,7 +3,7 @@
 # =============================================
 
 title: "Baydrogo"
-description: "Çöle bakan odadan notlar: okumak, yazmak ve beklemek üzerine."
+description: "Notes from a room facing the desert: on reading, writing and waiting."
 bulten: "https://buttondown.email/baydrogo"
 kenar_cubugu: sol   # sol | sag
 author: "Baydrogo"
@@ -12,6 +12,7 @@ url: "https://baydrogo.com"
 baseurl: ""
 
 # İsteğe bağlı IndieWeb bağlantıları. Doldurulanlar sayfanın <head> kısmına eklenir.
+micro_blog: "https://micro.blog/baydrogo"          # rel="me": micro.blog profili doğrulaması
 # mastodon: "https://mastodon.social/@baydrogo"   # rel="me" doğrulaması için
 # webmention: "baydrogo.com"                      # webmention.io kullanıcı adı
 
@@ -26,7 +27,7 @@ plugins:
 
 permalink: /:title/
 
-lang: tr
+lang: en
 timezone: Europe/Istanbul
 
 markdown: kramdown
@@ -41,6 +42,7 @@ defaults:
     values:
       layout: "post"
       tur: "yazi"
+      lang: "tr"     # eski içerik Türkçe; Obsidian'da `dil: en` olan yeni yazılar İngilizce
   - scope:
       path: "_posts/notlar"
       type: "posts"
@@ -48,6 +50,10 @@ defaults:
       layout: "not"
       tur: "not"
       permalink: "/:year/:month/:day/:title/"
+  - scope:
+      path: "sayfalar"
+    values:
+      lang: "tr"
 
 exclude:
   - Gemfile

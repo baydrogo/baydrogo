@@ -1,12 +1,13 @@
 <footer class="alt">
   <p class="alt-sol">
-    <img class="karpuz" src="{{ '/assets/karpuz.svg' | relative_url }}" alt="Karpuz dilimi: Filistin'le dayanışma" title="Free Palestine" width="27" height="14">
+    <img class="karpuz" src="{{ '/assets/karpuz.svg' | relative_url }}" alt="Watermelon slice: solidarity with Palestine" title="Free Palestine" width="27" height="14">
     © {{ site.time | date: "%Y" }} {{ site.title }}
   </p>
   <p class="alt-sag">
-    <a href="{{ '/etiketler/' | relative_url }}">Etiketler</a>
+    <a href="{{ '/etiketler/' | relative_url }}">Tags</a>
+    {%- if site.micro_blog %}<a href="{{ site.micro_blog }}" rel="me">Micro.blog</a>{% endif %}
     <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
     <a href="{{ '/feed.json' | relative_url }}">JSON Feed</a>
-    {%- if site.bulten %}<a href="{{ site.bulten }}">Bülten</a>{% endif %}
+    {%- if site.bulten %}<a href="{{ site.bulten }}">Newsletter</a>{% endif %}
   </p>
 </footer>

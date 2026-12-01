@@ -9,14 +9,17 @@ permalink: /feed.json
   "feed_url": {{ '/feed.json' | absolute_url | jsonify }},
   "language": {{ site.lang | jsonify }},
   "items": [
+    {%- assign mutlak_src = 'src="' | append: site.url | append: '/' -%}
+    {%- assign mutlak_href = 'href="' | append: site.url | append: '/' -%}
     {%- for g in site.posts limit: 30 %}
+    {%- assign icerik = g.content | replace: 'src="/', mutlak_src | replace: 'href="/', mutlak_href %}
     {
       "id": {{ g.url | absolute_url | jsonify }},
       "url": {{ g.url | absolute_url | jsonify }},
       {%- if g.tur != "not" or g.baslikli %}
       "title": {{ g.title | jsonify }},
       {%- endif %}
-      "content_html": {{ g.content | jsonify }},
+      "content_html": {{ icerik | jsonify }},
       "date_published": {{ g.date | date_to_xmlschema | jsonify }},
       "authors": [{ "name": {{ g.author | default: site.author | jsonify }} }],
       "tags": {{ g.tags | jsonify }}

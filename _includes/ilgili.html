@@ -7,7 +7,7 @@
 {%- assign related = related | uniq -%}
 {%- if related.size > 0 %}
 <section class="ilgili">
-  <p class="bolum-etiketi">Benzer yazılar</p>
+  <p class="bolum-etiketi">Related posts</p>
   <ul class="kartlar">
     {%- for p in related limit: 5 %}
     {% include kart.html girdi=p %}

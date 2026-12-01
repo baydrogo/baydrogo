@@ -1,10 +1,10 @@
 ---
 layout: default
 ---
-<a class="banner" href="{{ '/hakkinda/' | relative_url }}"><img src="{{ '/assets/img/drogo-banner.webp' | relative_url }}" alt="Kaledeki odasında, çöle bakan pencerenin önünde masada yazı yazan bir subay" width="1200" height="300"></a>
+<a class="banner" href="{{ '/hakkinda/' | relative_url }}"><img src="{{ '/assets/img/drogo-banner.webp' | relative_url }}" alt="An officer writing at a desk in his room in a fortress, by a window overlooking the desert" width="1200" height="300"></a>
 
 <section class="son-yazilar">
-  <h2 class="gizli">Son yazılar ve notlar</h2>
+  <h2 class="gizli">Latest posts and notes</h2>
   <ul class="sade-liste h-feed">
     {%- for g in site.posts limit: 10 %}
     {%- assign _ay = g.date | date: "%-m" | minus: 1 %}
@@ -13,11 +13,11 @@ layout: default
         {%- if g.tur == "not" and g.baslikli != true %}{{ g.content | kesit: 10 }}{% else %}{{ g.title }}{% endif -%}
       </a>
       <span class="liste-sag">
-        {%- if g.tur == "not" %}<span class="tur-isareti">not</span>{% endif -%}
-        <time class="dt-published" datetime="{{ g.date | date_to_xmlschema }}">{{ g.date | date: "%-d" }} {{ site.data.tr.kisa[_ay] }} {{ g.date | date: "%Y" }}</time>
+        {%- if g.tur == "not" %}<span class="tur-isareti">note</span>{% endif -%}
+        <time class="dt-published" datetime="{{ g.date | date_to_xmlschema }}">{{ g.date | date: "%-d %b %Y" }}</time>
       </span>
     </li>
     {%- endfor %}
   </ul>
 </section>
-<p class="tumu-bag"><a href="{{ '/yazilar/' | relative_url }}">Tüm yazılar →</a><a href="{{ '/notlar/' | relative_url }}">Tüm notlar →</a></p>
+<p class="tumu-bag"><a href="{{ '/yazilar/' | relative_url }}">All posts →</a><a href="{{ '/notlar/' | relative_url }}">All notes →</a></p>

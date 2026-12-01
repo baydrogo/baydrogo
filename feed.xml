@@ -11,7 +11,10 @@ permalink: /feed.xml
     <language>{{ site.lang }}</language>
     <lastBuildDate>{{ site.time | date_to_rfc822 }}</lastBuildDate>
     <atom:link href="{{ '/feed.xml' | absolute_url }}" rel="self" type="application/rss+xml"/>
+    {%- assign mutlak_src = 'src="' | append: site.url | append: '/' -%}
+    {%- assign mutlak_href = 'href="' | append: site.url | append: '/' -%}
     {%- for g in site.posts limit: 30 %}
+    {%- assign icerik = g.content | replace: 'src="/', mutlak_src | replace: 'href="/', mutlak_href %}
     <item>
       {%- comment %}Notlar başlıksız gider; micro.blog ve okuyucular bunları kısa not olarak gösterir.{% endcomment %}
       {%- if g.tur != "not" or g.baslikli %}
@@ -24,7 +27,7 @@ permalink: /feed.xml
       {%- for e in g.tags %}
       <category>{{ e | xml_escape }}</category>
       {%- endfor %}
-      <description>{{ g.content | xml_escape }}</description>
+      <description>{{ icerik | xml_escape }}</description>
     </item>
     {%- endfor %}
   </channel>
